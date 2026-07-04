@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Bookings</title>
+
+<style>
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+table,th,td{
+
+border:1px solid black;
+
+padding:10px;
+
+text-align:center;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2 align="center">
+
+Movie Bookings
+
+</h2>
+
+<table>
+
+<tr>
+
+<th>Booking ID</th>
+
+<th>Name</th>
+
+<th>Movie</th>
+
+<th>Seat</th>
+
+<th>Tickets</th>
+
+<th>Comments</th>
+
+<th>Action</th>
+
+</tr>
+
+{% for row in bookings %}
+
+<tr>
+
+<td>{{row[0]}}</td>
+
+<td>{{row[1]}}</td>
+
+<td>{{row[2]}}</td>
+
+<td>{{row[3]}}</td>
+
+<td>{{row[4]}}</td>
+
+<td>{{row[5]}}</td>
+
+<td>
+
+<a href="/cancel/{{row[0]}}">
+
+Delete
+
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">
+
+<button>
+
+Back
+
+</button>
+
+</a>
+
+</body>
+
+</html>

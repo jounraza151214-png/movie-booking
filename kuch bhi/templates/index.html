@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Movie Ticket Booking</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f2f2f2;
+}
+
+.container{
+width:450px;
+margin:auto;
+background:white;
+padding:20px;
+margin-top:30px;
+border-radius:10px;
+}
+
+input,select,textarea{
+width:100%;
+padding:8px;
+margin:8px 0;
+}
+
+button{
+padding:10px;
+margin-top:10px;
+width:48%;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2 align="center">Movie Ticket Booking</h2>
+
+<form action="/book" method="POST">
+
+Booking ID
+
+<input
+type="text"
+name="booking_id"
+required>
+
+Customer Name
+
+<input
+type="text"
+name="customer_name"
+required>
+
+Movie Name
+
+<select name="movie_name">
+
+<option>Leo</option>
+
+<option>Jawan</option>
+
+<option>Pushpa 2</option>
+
+<option>Kalki 2898 AD</option>
+
+<option>Avengers Endgame</option>
+
+</select>
+
+Seat Type
+
+<br><br>
+
+<input
+type="radio"
+name="seat_type"
+value="Silver"
+checked>
+
+Silver
+
+<input
+type="radio"
+name="seat_type"
+value="Gold">
+
+Gold
+
+<input
+type="radio"
+name="seat_type"
+value="Platinum">
+
+Platinum
+
+<br><br>
+
+Number of Tickets
+
+<input
+type="number"
+name="tickets"
+required>
+
+Comments
+
+<textarea
+name="comments">
+</textarea>
+
+<button type="submit">
+Book Ticket
+</button>
+
+<button type="reset">
+Cancel Booking
+</button>
+
+</form>
+
+<br>
+
+<a href="/view">
+<button style="width:100%;">
+View Bookings
+</button>
+</a>
+
+</div>
+
+</body>
+</html>
